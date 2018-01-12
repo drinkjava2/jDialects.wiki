@@ -1,4 +1,4 @@
-  * User Manual
+  * User's Guide
     * [[Motivation|Motivation]]
     * [[Getting Started|GettingStarted]]
     * [[Pagination|Pagination]]
@@ -12,7 +12,6 @@
       * [[In jSqlBox|InjSqlBox]]
       * [[In MyBatis|InMyBatis]]
     * [[Release History|ReleaseHistory]]
-
   * 中文用户手册
     * [[前言|前言]]
     * [[配置与入门|配置与入门]]
