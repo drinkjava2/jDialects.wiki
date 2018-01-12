@@ -12,7 +12,7 @@
       * [[在jSqlBox项目中|在jSqlBox项目中]]
       * [[在MyBatis中使用|在MyBatis中使用]]
     * [[版本发布记录|版本发布记录]]
-  * English User Manual
+  * User Manual
     * [[Motivation|Motivation]]
     * [[Getting Started|GettingStarted]]
     * [[Pagination|Pagination]]
