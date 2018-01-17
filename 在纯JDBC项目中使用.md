@@ -57,5 +57,5 @@ public class Demo {
 	}
 }
 ```
-这个示例演示了在纯Jdbc环境下，利用jDialects的DDL生成、分页、函数变换功能，实现了一套代码可以跑在所有数据库上，只需要根据不同的数据在连接池里配置不同的数据库连接参数即可。
-纯JDBC的使用是比较繁琐的，通常要编写一些小方法将纯JDBC包装一下，来简化编码(这方面的典型可见Apache-DbUtils和JdbcTempalte项目)，本例也不例外，也编写了一些小方法如execute、queryForObject等，只是为了节省编幅没有照抄下来，上例的完整源代码请见[demo源码](../blob/master/jdialects-demo/demo-pure-jdbc/src/test/java/Demo.java)
+这个示例演示了在纯Jdbc环境下，利用jDialects的DDL生成、分页、函数变换功能，实现了一套代码可以跑在所有数据库上，只需要根据不同的数据在连接池里配置不同的数据库连接参数即可。  
+纯JDBC的使用是比较繁琐的，通常要编写一些小方法将纯JDBC包装一下，来简化编码(这方面的典型可见Apache-DbUtils和JdbcTempalte项目)，本例也不例外，也编写了一些小方法如execute、queryForObject等，只是为了节省编幅没有照抄下来，上例的完整源代码请参见[完整源码](../blob/master/jdialects-demo/demo-pure-jdbc/src/test/java/Demo.java)。
