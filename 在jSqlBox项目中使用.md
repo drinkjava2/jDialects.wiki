@@ -1,6 +1,6 @@
 ### jDialects在jSqlBox中的使用
-jSqlBox是一个建立在DbUtils内核上的持久层ORM工具，jDialects最早就是为了jSqlBox开发的，jSqlBox内部已包含了jDialects，所以使用了jSqlBox的项目无需再在pom.xml中添加对jDialects库的依赖了。
-jSqlBox与Hibernate和MyBatis之类的ORM工具相比，主要的区别之一在于它是没有session的，无需关心session的关闭，基本上无配置，可以随用随弃，更轻量化。
+jSqlBox是一个建立在DbUtils内核上的持久层ORM工具，jDialects最早就是为了jSqlBox开发的，jSqlBox内部已包含了jDialects，所以使用了jSqlBox的项目无需再在pom.xml中添加对jDialects库的依赖了。  
+jSqlBox与Hibernate和MyBatis之类的ORM工具相比，主要的区别之一在于它是没有session的，无需关心session的关闭，基本上无配置，可以随用随弃，更轻量化。  
 以下示例演示了利用jSqlBox来进行持久层开发，相比于纯Jdbc方式，可以看出jSqlBox的使用极大地精简了代码行数：
 
 ```
