@@ -58,4 +58,4 @@ public class Demo {
 }
 ```
 这个示例演示了在纯Jdbc环境下，利用到了jDialects的DDL生成、分页、函数变换功能。以上代码只需要更改数据源配置，就可以自动适应多种数据库，不必再为每一种数据库写对应的DDL和SQL了。  
-纯JDBC的使用是比较繁琐的，通常要编写一些小方法将纯JDBC包装一下，来简化编码(这方面的典型可见Apache-DbUtils和JdbcTempalte这两个工具)，本例也不例外，也编写了一些小方法如execute、queryForObject等，只是为了节省编幅没有照抄下来，上例的完整源代码请参见[完整源码](../blob/master/jdialects-demo/demo-pure-jdbc/src/test/java/Demo.java)。
+纯JDBC的使用是比较繁琐的，通常要编写一些小方法将纯JDBC包装一下，来简化编码(这方面的典型可见Apache-DbUtils和JdbcTempalte这两个工具)，本例也不例外，也编写了一些小方法如execute、queryForObject等，只是为了节省篇幅没有照抄下来，上例的完整源代码请参见[完整源码](../blob/master/jdialects-demo/demo-pure-jdbc/src/test/java/Demo.java)。
