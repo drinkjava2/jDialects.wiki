@@ -9,6 +9,7 @@
     * [[Reserved Words Check|ReservedWords]]
     * [[Supported databases|SupportedDatabases]]
     * [[Use in other tools|InOtherTools]]
+      * [[In Pure JDBC|InPureJDBC]]
       * [[In jSqlBox|InjSqlBox]]
       * [[In MyBatis|InMyBatis]]
     * [[Release History|ReleaseHistory]]
