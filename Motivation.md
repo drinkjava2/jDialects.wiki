@@ -1,3 +1,2 @@
-   jDialects起初是为jSqlBox项目开发的一个工具库，用于提供支持多种数据库方言功能。但在编写过程中发现，不光是jSqlBox,其它一些ORM项目、非ORM类项目都有类似的跨数据库需求，这是所有持久层工具必须解决的一个问题，所以将这个工具库提取出来做为一个单独的项目来开发。目前纯Jdbc、JdbcTemplate、DbUtils、MyBatis等工具都不具备跨数据库支持功能，需要针对每一种数据库写不同的SQL，增加了开发工作量。jDialects可用来作为一种通用的、可用于所有基于原生SQL的持久层工具的数据库方言解决方案，它具有比较齐全的分页、函数变换、DDL生成、主键生成、JPA解析等多项与数据库方言相关的功能。它的主要数据库方言数据来源于Hibernate，这是因为考虑到Hibernate的方言比较齐全和成熟(但是Hibernate本身的方言功能与Hibernate内核捆绑在一起，不能单独使用)。  
-   jDialect是一个独立的小项目，发布包只有260K大小，没有第三方库依赖。只要用到了原生SQL，就可以利用它来实现跨数据库开发。对于一些ORM项目来说，也可以考虑引入jDialects来避免重复造轮子。jDialects项目的基础数据部分是由代码生成工具从Hibernate中抽取自动生成，这从一定程度上也保证了它的代码质量。代码生成工具详见[jDiagen](https://github.com/drinkjava2/jDiagen)项目。  
-   jDialects运行需求为至少Java6或以上版本。  
+# HELP NEEDED
+ Looking for someone transfer Chinese Wiki pages to English.
