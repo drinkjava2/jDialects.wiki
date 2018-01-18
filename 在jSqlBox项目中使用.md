@@ -52,4 +52,4 @@ public class Demo {
 ```
 以上代码利用到了jDialects的DDL生成、分页、函数变换、jSqlBox的ActiveRecord及各种查询方法。  
 同样地，以上代码只需要更改数据源配置，就可以自动适应多种数据库，不必为每一种数据库写对应的DDL和SQL了。  
-上例的完整源码请参见示例项目中的[demo源码](../blob/master/jdialects-demo/demo-jsqlbox/src/test/java/Demo.java)。
+上例的完整源码请参见示例项目中的[demo源码](../blob/master/jdialects-demo/demo-jsqlbox/src/test/java/com/github/drinkjava2/demo/Demo.java)。
