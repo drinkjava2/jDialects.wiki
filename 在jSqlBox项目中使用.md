@@ -36,7 +36,7 @@ public class Demo {
 		for (int i = 1; i <= 100; i++) {
 			User u = new User();
 			u.setFirstName("Foo" + i);
-			u.setFirstName("Bar" + i);
+			u.setLastName("Bar" + i);
 			u.setAge(i);
 			u.insert();
 		}
