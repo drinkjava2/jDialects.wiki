@@ -1,6 +1,6 @@
 ### 在MyBatis中使用
-MyBatis已经有了很多分页插件，所以jDialects的分页功能对于MyBatis就不重要了，但是MyBatis不支持跨数据库的DDL生成功能和函数变换功能，这时jDialects可以上场了，以下的示例演示了利用jSqlBox(内含jDialets)与MyBatis混合使用，使MyBatis具有DDL生成、分页、函数变换、ActiveRecord支持的能力。  
-注：最近有一个MyBatis-Plus插件也可以提供分页和ActiveRecord功能，但是jSqlBox与MyBatis-Plus的区别是: MyBatis-Plus只能在MyBatis环境下使用。而jSqlBox是个独立的微型持久层工具，既可以单独使用，也可以轻易地与任何其它持久层工具混用，这是因为它基于DbUtils的架构非常轻量，贴近JDBC底层，没有会话(session)这种复杂的设计。
+MyBatis已经有了很多分页插件，所以jDialects的分页功能对于MyBatis就不重要了，但是MyBatis不支持跨数据库的DDL生成功能和函数变换功能，这时就可以考虑jDialects了。以下的示例演示了利用jSqlBox(内含jDialets)与MyBatis混合使用，使MyBatis具有DDL生成、分页、函数变换、ActiveRecord支持的能力。  
+注：最近有一个MyBatis-Plus插件也可以提供分页和ActiveRecord功能，但是jSqlBox与MyBatis-Plus的区别是: MyBatis-Plus只能在MyBatis环境下使用，而jSqlBox是个独立的微型持久层工具，可以单独使用，也可以轻易地与其它持久层工具混用，这是因为它的架构非常轻量，贴近JDBC底层，没有会话(session)这种设计。
 ```
 public class Demo {
 	protected static ThreadLocal<Object[]> paginInfo = new ThreadLocal<Object[]>();
@@ -118,8 +118,8 @@ public class Demo {
 	}
 }
 ```
-上例代码看起来很长，但是考虑到其中包含了一个晦涩难懂的MyBatis插件源码，这点长度同学们应该能接受吧。  
+上例代码看起来很长，但是考虑到其中包含了一个晦涩难懂的MyBatis插件源码，这个长度同学们应该能接受吧。  
 同样地，此例可以运行在所有数据库上，以上代码只需要更改数据源配置，就可以自动适应多种数据库，不必为每一种数据库写对应的DDL和SQL了(看起来和MyBatis的“一种数据库写一种SQL”的口号背道而驰了) 。  
 上例中的JDialectsPlugin是一个MyBatis插件，通常在MyBatis中是用xml配置的，只是为了演示，我把所有内容都塞到上面一个Java文件里了，没用到XML。  
-这个示例中简单地用ThreadLocal来传递参数到plugIn中，为了安全起见，必须用try-finally块在分页结束后确保清除ThreadLocal参数，否则后果很严重。  
+这个示例中简单地用ThreadLocal来传递参数到plugIn中，这是我能想到的最简单、最懒惰的方法，为了安全起见，必须用try-finally块在分页结束后确保清除ThreadLocal参数，否则后果很严重。  
 上例的完整源码请参见示例项目中的[Demo源码](../blob/master/jdialects-demo/demo-mybatis/src/test/java/com/github/drinkjava2/demo/Demo.java)。
