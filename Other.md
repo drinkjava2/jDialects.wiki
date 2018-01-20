@@ -1,7 +1,7 @@
 ### Other features of jDialects
 
-[[Reserved Words|ReservedWords]]  
+[[Reserved Words Checking|ReservedWords]]  
 
-[[Data Type|Data Type]]  
+[[Data Type Translate|Data Type]]  
 
-[[Logger|Logger]]  
+[[Logger Output|Logger]]  
