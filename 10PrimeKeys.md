@@ -51,28 +51,24 @@ tableModel.column("someField").LONG().idGenerator("t1");
 ```
 
 #### Auto
-Auto类型，由ORM工具来决定采用何种方式来生成主键，可能是Table、Sequence、Identity之一。  
-用@AutoId注解来标注在字段上，与其等效的Java配置方法是autoId()。  
-这个标记在DDL生成时，如果数据库方言支持Sequence, 会创建一个名为"jdia_seq_autoid"的序列，用于生成ID。 如果数据库不支持Sequence, 会创建一个名为"jdia_table_autoid"的表格，用来生成ID。  
-ORM工具可以用dialect.getNexID方法来获取由数据库自动生成的ID值。   
+Use @AutoId annotation or autoId() Java method.
+Auto type will determined by ORM tool to choose use which way to generate the prime key, may be Table or Sequence.
 
 #### TimeStampId
-采用本机当前时间毫秒数x1000000再加上一个递增值的Long类型作为主键，适用于对主键要求比较简单的场合。  
-用@TimeStampId注解来标注在字段上，与其等效的Java配置方法是timeStampId()。  
-这个标记对DDL生成没有影响，但是ORM工具可以用dialect.getNexID方法来获取这个Long类型的主键值。  
+Use @TimeStampId annotation or timeStampId() Java method.
+This kind of prime key use current millisecondx1000000 plus a increment value as prime key.
 
 #### SortedUUID
-这种主键策略可以生成类似如下格式的主键, 即由一个1开头且递增的数字打头，后面跟一串随机字符：
-10001nmpqhegly8eozssq2p1b  
-10002dligkilfiskjf23klsdf  
-10003lvbifi35dfjia31kdsfg   
-因为这种主键生成方式比较少用，只有Java配置方式，没有注解，用法示例如下：
+Use sortedUUIDGenerator() java method, there is no Annotation for this prime key generator.
+To configure it, use:
 ```
 tableModel.sortedUUIDGenerator("sortedId1", 5, 20); 
 table.column("id").STRING(20).pkey().idGenerator("sortedId1");
 ```
-sortedUUIDGenerator方法的第一个参数为主键生成器名，第二个参数为递增数字的位数，第三个参数为随机字符的位数，随机字符采用Base36编码。  
-这个Java主键生成策略内部引用了Auto主键生成策略，将视数据库是否支持Sequence而生成不同的DDL。ORM工具可以用dialect.getNexID方法来获取生成的主键值。 
+SortedUUID can build below format prime keys:
+10001nmpqhegly8eozssq2p1b  
+10002dligkilfiskjf23klsdf  
+10003lvbifi35dfjia31kdsfg   
 
-#### 默认ID生成策略
-当一个列被标记为主键，但是没有为它标记任何主键生成策略时，jDialect不做任何事，即假定被标为主键的列的值由外部程序来赋值。
+#### Default prime key generate policy 
+If a column be configured as a prime key by use @Id or @PKey annotation but no generator be configured, jDialects do nothing to this column, i.e., jDialects believe this column's value will be filled by out side program. 
