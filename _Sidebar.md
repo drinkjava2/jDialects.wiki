@@ -23,7 +23,7 @@
     * [[Motivation|Motivation]]
     * [[Getting Started|GettingStarted]]
     * [[Pagination|Pagination]]
-    * [[Function|Function]]
+    * [[Function Translate|FunctionTranslate]]
     * [[Create DDL|CreateDDL]]
       *  [[Annotation|Annotation]]
       *  [[Java Method|JavaMethod]]
