@@ -1,4 +1,5 @@
-#### Use In MyBatis
+### Use jDialects In MyBatis
+Here use jSqlBox insteand of pure jDialects in MyBatis because jSqlBox inside included jDialects and offer more functions.  
 Exmple:
 ```
 public class Demo {
