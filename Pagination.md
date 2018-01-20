@@ -1,4 +1,3 @@
-### Pagination
 According current dialect，use paginate method can translate a normal SQL to paginated SQL:
 ```
    DataSource dataSource= new HikariDataSource();//DataSource
