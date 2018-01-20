@@ -1,0 +1,1 @@
+Call Dialect.setAllowShowDialectLog(true) will out put all DDL/SQL generated or translated by jDialects. but suggest use this method only use for debugging.
