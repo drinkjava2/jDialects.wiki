@@ -39,3 +39,4 @@
       * [[In jSqlBox|InSqlBox]]
       * [[In MyBatis|InMyBatis]]
     * [[Supported databases|SupportedDatabases]]
+    * [[Release History|ReleaseHistory]]
