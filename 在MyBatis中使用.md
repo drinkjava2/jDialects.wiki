@@ -1,7 +1,5 @@
 ### 在MyBatis中使用
 MyBatis已经有了很多分页插件，所以jDialects的分页功能对于MyBatis不重要，但MyBatis不支持跨数据库的DDL生成和函数变换功能，这时可以考虑用上jDialects。以下的示例演示了利用jSqlBox(内含jDialets)与MyBatis混合使用，使MyBatis具有DDL生成、分页、函数变换、ActiveRecord支持的能力。  
-
-注：最近有一个MyBatis-Plus插件也可以提供分页和ActiveRecord功能，但是jSqlBox与MyBatis-Plus的区别是: MyBatis-Plus只能在MyBatis环境下使用，而jSqlBox是独立的持久层工具，架构更轻量，对原生JDBC支持多，可以很容易与其它持久层工具混用。
 ```
 public class Demo {
 	protected static ThreadLocal<Object[]> paginInfo = new ThreadLocal<Object[]>();
