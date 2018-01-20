@@ -1,4 +1,4 @@
-### In jSqlBox
+#### Use jDialects in jSqlBox
 jSqlBox is a small ORM tool based on Apache-common-DbUtils and jDialects. To use jSqlBox, no need add jDialects's dependency in pom.xml because jSqlBox already included this dependency.  
 Demo source code: 
 ```
