@@ -51,4 +51,4 @@ public class Demo {
 ```
 Above demo used jDialects's DDL、pagination、function translate and jSqlBox's ActiveRecord。  
 The demo can run on different databases only need change the DataSource setting.  
-[Full source code of the demo](../blob/master/jdialects-demo/demo-jsqlbox/src/test/java/com/github/drinkjava2/demo/Demo.java)。
+[Full source code of the demo](../blob/master/demo/demo-jsqlbox/src/test/java/com/github/drinkjava2/demo/Demo.java)。
