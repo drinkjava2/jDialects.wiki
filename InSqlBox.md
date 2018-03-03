@@ -9,25 +9,56 @@ public class Demo {
 		@UUID25
 		@Id
 		private String id;
+
 		private String firstName;
+
 		private String lastName;
+
 		private Integer age;
-                // Getter & setters 略
+
+		public String getId() {
+			return id;
+		}
+
+		public void setId(String id) {
+			this.id = id;
+		}
+
+		public String getFirstName() {
+			return firstName;
+		}
+
+		public void setFirstName(String firstName) {
+			this.firstName = firstName;
+		}
+
+		public String getLastName() {
+			return lastName;
+		}
+
+		public void setLastName(String lastName) {
+			this.lastName = lastName;
+		}
+
+		public Integer getAge() {
+			return age;
+		}
+
+		public void setAge(Integer age) {
+			this.age = age;
+		}
 	}
 
 	@Test
 	public void doTest() {
 		HikariDataSource ds = new HikariDataSource();// DataSource
-
-		// H2 is a memory database
 		ds.setDriverClassName("org.h2.Driver");
 		ds.setJdbcUrl("jdbc:h2:mem:DBName;MODE=MYSQL;DB_CLOSE_DELAY=-1;TRACE_LEVEL_SYSTEM_OUT=0");
 		ds.setUsername("sa");
 		ds.setPassword("");
 
 		SqlBoxContext ctx = new SqlBoxContext(ds);
-                SqlBoxContext.setDefaultContext(ctx);
-
+		SqlBoxContext.setGlobalSqlBoxContext(ctx);
 		String[] ddlArray = ctx.toDropAndCreateDDL(User.class);
 		for (String ddl : ddlArray)
 			ctx.quiteExecute(ddl);
@@ -39,12 +70,17 @@ public class Demo {
 			u.setAge(i);
 			u.insert();
 		}
-		Assert.assertEquals(100, ctx.nQueryForLong("select count(*) from users"));
-		List<Map<String, Object>> users = ctx.nQuery(new MapListHandler(),
-				ctx.paginate(2, 10, "select concat(firstName, ' ', lastName) as UserName, age from users where age>?"), 50);
+		Assert.assertEquals(100, ctx.nQueryForLongValue("select count(*) from users"));
+
+		List<Map<String, Object>> users = ctx.nQueryForMapList(
+				ctx.pagin(2, 10, "select concat(firstName, ' ', lastName) as USERNAME, age from users where age>?"),
+				50);
+
 		Assert.assertEquals(10, users.size());
+
 		for (Map<String, Object> map : users)
 			System.out.println("UserName=" + map.get("USERNAME") + ", age=" + map.get("AGE"));
+
 		ds.close();
 	}
 }
