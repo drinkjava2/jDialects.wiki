@@ -59,4 +59,4 @@ public class Demo {
 }
 ```
 Above demoe can run on different databases, only need change the DataSource setting.  
-[Full source code of the demo](../blob/master/jdialects-demo/demo-pure-jdbc/src/test/java/com/github/drinkjava2/demo/Demo.java)。
+[Full source code of the demo](../blob/master/demo/demo-pure-jdbc/src/test/java/com/github/drinkjava2/demo/Demo.java)。
