@@ -121,4 +121,4 @@ public class Demo {
 同样地，此例可以运行在所有数据库上，以上代码只需要更改数据源配置，就可以自动适应多种数据库，不必为每一种数据库写对应的DDL和SQL了(看起来和MyBatis的“一种数据库写一种SQL”的口号背道而驰了) 。  
 上例中的JDialectsPlugin是一个MyBatis插件，通常在MyBatis中是用xml配置的，只是为了演示，我把所有内容都塞到上面一个Java文件里了，没用到XML。  
 这个示例中简单地用ThreadLocal来传递分页参数到plugIn中，这是我能想到的最简单、最懒惰的解决方案，但为了安全起见，必须用try-finally块在分页结束后确保清除ThreadLocal参数，否则后果很严重。  
-上例的完整源码请参见示例项目中的[Demo源码](../blob/master/jdialects-demo/demo-mybatis/src/test/java/com/github/drinkjava2/demo/Demo.java)。
+上例的完整源码请参见示例项目中的[Demo源码](../blob/master/demo/demo-mybatis/src/test/java/com/github/drinkjava2/demo/Demo.java)。
