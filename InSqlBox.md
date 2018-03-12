@@ -2,7 +2,7 @@
 jSqlBox is a small ORM tool based on Apache-common-DbUtils and jDialects. To use jSqlBox, no need add jDialects's dependency in pom.xml because jSqlBox already included this dependency.  
 Demo source code: 
 ```
-public class Demo {
+public class TestDemo {
 
 	@Table(name = "users")
 	public static class User extends ActiveRecord {
@@ -87,4 +87,4 @@ public class Demo {
 ```
 Above demo used jDialects's DDL、pagination、function translate and jSqlBox's ActiveRecord。  
 The demo can run on different databases only need change the DataSource setting.  
-[Full source code of the demo](../blob/master/demo/demo-jsqlbox/src/test/java/com/github/drinkjava2/demo/Demo.java)。
+[Full source code of the demo](../blob/master/demo/demo-jsqlbox/src/test/java/com/github/drinkjava2/demo/TestDemo.java)。
