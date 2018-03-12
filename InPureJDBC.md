@@ -1,7 +1,7 @@
 #### Use jDialects In pure-JDBC environment
 Below is an example shows by use jDialects's Pagination, Function translate and DDL output features:
 ```
-public class Demo {
+public class TestDemo {
 	@Test
 	public void doTest() {
 		HikariDataSource ds = new HikariDataSource();// DataSource
@@ -59,4 +59,4 @@ public class Demo {
 }
 ```
 Above demoe can run on different databases, only need change the DataSource setting.  
-[Full source code of the demo](../blob/master/demo/demo-pure-jdbc/src/test/java/com/github/drinkjava2/demo/Demo.java)。
+[Full source code of the demo](../blob/master/demo/demo-pure-jdbc/src/test/java/com/github/drinkjava2/demo/TestDemo.java)。
