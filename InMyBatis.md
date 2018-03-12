@@ -2,7 +2,7 @@
 Here use jSqlBox instead of use jDialects in MyBatis because at inside of jSqlBox included jDialects and jSqlBox offers more functions.  
 Exmple:
 ```
-public class Demo {
+public class TestDemo {
 	protected static ThreadLocal<Object[]> paginInfo = new ThreadLocal<Object[]>();
 
 	@Table(name = "users")
@@ -120,4 +120,4 @@ public class Demo {
 ```
 Above demo used jDialects's DDL、pagination、function translate and jSqlBox's ActiveRecord.  
 The demo can run on different databases only need change the DataSource setting.  
-[Full source code of the demo](../blob/master/jdialects-demo/demo-mybatis/src/test/java/com/github/drinkjava2/demo/Demo.java).
+[Full source code of the demo](../blob/master/jdialects-demo/demo-mybatis/src/test/java/com/github/drinkjava2/demo/TestDemo.java).
