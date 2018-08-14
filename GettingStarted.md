@@ -4,7 +4,7 @@ jDialects need Java6 or above, put below in pom.xml：
 	<dependency>  
 		<groupId>com.github.drinkjava2</groupId>  
 		<artifactId>jdialects</artifactId>  
-		<version>1.0.7</version> 
+		<version>2.0.2</version>  <!-- or new version -->
 	</dependency>
 ```
 Or download "jdialects-x.x.x.jar" from [Maven central](http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22jdialects%22)  
