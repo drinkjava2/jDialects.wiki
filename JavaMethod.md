@@ -36,27 +36,27 @@ Java method configuration Example:
 			System.out.println(ddl);
 	}
 ```    
-Explanation:
-*)LONG()、STRING()...methods: column type definition:  
+Explanation:  
+* LONG()、STRING()...methods: column type definition:  
 Common: BOOLEAN,DOUBLE,FLOAT,INTEGER,LONG(=BIGINT),SHORT(=SMALLINT),BIGDECIMAL(=NUMERIC),STRING(=VARCHAR),DATE,TIME,TIMESTAMP,BIGINT,VARCHAR  
 Un-common：BINARY,BIT,BLOB,CHAR,CLOB,DECIMAL,LONGNVARCHAR,LONGVARBINARY,LONGVARCHAR,NCHAR,NCLOB,NUMERIC,NVARCHAR,REAL,SMALLINT,TINYINT,VARBINARY  
-*)pkey(): Primary key definition.  
-*)identityId(): Identity column, note some databases do not support identity.  
-*)unique:  Unique constraint definition.  
-*)index(): Index definition.  
-*)notNull(): Not null column definition.  
-*)check(): Check constraint definition.  
-*)defaultValue(): default value definition.  
-*)fkey() method: foreign key definition, format: column.fkey(ftable，fcol1, fcol2...).  
-*)SingleXxx() methods: shortcut method to build foreign key, index, unique constraints but only works for 1 column   
-*)comment(): comment definition.  
-*)autoID(): Similar like JPA's @Auto type, in program using dialect.getNextAutoID(connection) to get a Long type ID.  
-*)tableGenerator() and sequenceGenerator(): Simliar like JPA's @TableGenerator and @SequenceGenerator type.  
-*)dialect's toDropDDL(), toCreateDDL() and toDropAndCreateDDL() methods: build DDL String Array。DDLFormatter.format() can be used format DDL.  
-*)toCreateDDL() method will run reserved words checking, if found reserved words like "user"、"order" will throw an Exception.  
-*)table.engineTail() method: put extra String behind DDL tail only when database(like MySql) support engine。column.tail() add extra String on column definition.  
-*)FKeyConst and ColumnsModel has tail() method to add extra String piece at end of DDL definition.  
-*)entityField() method: mark a column be mapped to a Java POJO's field, this is designed for ORM tool
+* pkey(): Primary key definition.  
+* identityId(): Identity column, note some databases do not support identity.  
+* unique:  Unique constraint definition.  
+* index(): Index definition.  
+* notNull(): Not null column definition.  
+* check(): Check constraint definition.  
+* defaultValue(): default value definition.  
+* fkey() method: foreign key definition, format: column.fkey(ftable，fcol1, fcol2...).  
+* SingleXxx() methods: shortcut method to build foreign key, index, unique constraints but only works for 1 column   
+* comment(): comment definition.  
+* autoID(): Similar like JPA's @Auto type, in program using dialect.getNextAutoID(connection) to get a Long type ID.  
+* tableGenerator() and sequenceGenerator(): Simliar like JPA's @TableGenerator and @SequenceGenerator type.  
+* dialect's toDropDDL(), toCreateDDL() and toDropAndCreateDDL() methods: build DDL String Array。DDLFormatter.format() can be used format DDL.  
+* toCreateDDL() method will run reserved words checking, if found reserved words like "user"、"order" will throw an Exception.  
+* table.engineTail() method: put extra String behind DDL tail only when database(like MySql) support engine。column.tail() add extra String on column definition.  
+* FKeyConst and ColumnsModel has tail() method to add extra String piece at end of DDL definition.  
+* entityField() method: mark a column be mapped to a Java POJO's field, this is designed for ORM tool
 
 Result of above example:  
 ```
